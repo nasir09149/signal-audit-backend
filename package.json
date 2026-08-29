@@ -1,0 +1,16 @@
+{
+  "name": "signal-audit-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fetches real HTTP response headers for a URL, with SSRF protections, for the Signal Audit security-header scanner.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
